@@ -172,7 +172,7 @@ async def start(client, message):
                 await asyncio.sleep(100)
                 await lazy.delete()
                 btnlazy = [[
-                    InlineKeyboardButton("Get File Again", url='https://t.me/iPapkornAlphaa')
+                    InlineKeyboardButton("Get File Again", url='https://t.me/HomeCineema')
                     ]]
                 await client.send_message(chat_id = message.from_user.id, text=f"<b>Your Request Has Been Deleted👍🏻</b> \n(𝘋𝘶𝘦 𝘛𝘰 𝘈𝘷𝘰𝘪𝘥 𝘊𝘰𝘱𝘺𝘳𝘪𝘨𝘩𝘵𝘴 𝘐𝘴𝘴𝘶𝘦😌) \n\n<b>Iꜰ Yᴏᴜ Wᴀɴᴛ Tʜᴀᴛ Fɪʟᴇ, Rᴇqᴜᴇꜱᴛ Aɢᴀɪɴ ❤👇</b>",reply_markup=InlineKeyboardMarkup(btnlazy))
 
@@ -246,7 +246,7 @@ async def start(client, message):
             await asyncio.sleep(100)
             await lazy.delete()
             btnlazy = [[
-                    InlineKeyboardButton("Get File Again", url='https://t.me/iPapkornAlphaa')
+                    InlineKeyboardButton("Get File Again", url='https://t.me/HomeCineema')
                     ]]
             await client.send_message(chat_id = message.from_user.id, text=f"<b>Your Request Has Been Deleted👍🏻</b> \n(𝘋𝘶𝘦 𝘛𝘰 𝘈𝘷𝘰𝘪𝘥 𝘊𝘰𝘱𝘺𝘳𝘪𝘨𝘩𝘵𝘴 𝘐𝘴𝘴𝘶𝘦😌) \n\n<b>Iꜰ Yᴏᴜ Wᴀɴᴛ Tʜᴀᴛ Fɪʟᴇ, Rᴇqᴜᴇꜱᴛ Aɢᴀɪɴ ❤👇</b>",reply_markup=InlineKeyboardMarkup(btnlazy))
 
@@ -291,7 +291,7 @@ async def start(client, message):
     await asyncio.sleep(100)
     await lazy.delete()
     btnlazy = [[
-            InlineKeyboardButton("Get File Again", url='https://t.me/iPapkornAlphaa')
+            InlineKeyboardButton("Get File Again", url='https://t.me/HomeCineema')
             ]]
     await client.send_message(chat_id = message.from_user.id, text=f"<b>Your Request Has Been Deleted👍🏻</b> \n(𝘋𝘶𝘦 𝘛𝘰 𝘈𝘷𝘰𝘪𝘥 𝘊𝘰𝘱𝘺𝘳𝘪𝘨𝘩𝘵𝘴 𝘐𝘴𝘴𝘶𝘦😌) \n\n<b>Iꜰ Yᴏᴜ Wᴀɴᴛ Tʜᴀᴛ Fɪʟᴇ, Rᴇqᴜᴇꜱᴛ Aɢᴀɪɴ ❤👇</b>",reply_markup=InlineKeyboardMarkup(btnlazy))
 
